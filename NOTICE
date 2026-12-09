@@ -1,0 +1,9 @@
+FinAcc
+Copyright 2026 Aaryan Malodiya, Abhisar Sharma, Aditi Nigam, and Atharva Bhandari
+
+This product includes software developed by the FinAcc team
+(https://github.com/Aaryan-Malodiya/FinAcc).
+
+The included fraud detection model (XGB_Transactions_Model.pkl) was trained
+using the IEEE-CIS Fraud Detection dataset (IEEE Computational Intelligence
+Society and Vesta Corporation) and is for educational and research use only.
